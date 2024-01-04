@@ -4,7 +4,7 @@
 
 export const environment = {
   production: false,
-  apiGatewayURL: 'http://16.16.67.133:3000'
+  apiGatewayURL: 'http//localhost:3000'
 };
 
 /*
